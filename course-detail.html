@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programme Details | Dykaan College Kenya</title>
+    <meta name="description" content="Detailed course overview, modules, entry requirements, duration, and career opportunities at Dykaan College Kenya.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/home.css">
+    <link rel="stylesheet" href="assets/css/pages.css">
+    <link rel="stylesheet" href="assets/css/courses.css">
+</head>
+<body>
+
+    <!-- ANNOUNCEMENT BAR -->
+    <div class="announcement-bar">
+        <div class="announcement-inner">
+            <div>
+                <span class="announcement-badge">Admissions Open</span>
+                <span>Ongoing Intake for Artisan, Certificate, Diploma & Short Courses!</span>
+            </div>
+            <div class="announcement-links">
+                <a href="campuses.html">Campuses</a>
+                <a href="fees.html">Fees Structure</a>
+                <a href="download-centre.html">Download Brochure</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- STICKY HEADER -->
+    <header class="site-header">
+        <div class="nav-container">
+            <a href="index.html" class="brand-logo">
+                <img src="assets/images/dykaan-logo.png" alt="Dykaan College Official Crest Logo">
+                <div class="brand-text">
+                    <span class="brand-name">DYKAAN COLLEGE</span>
+                    <span class="brand-motto">Skills for Today. Opportunities for Tomorrow.</span>
+                </div>
+            </a>
+
+          <nav>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="nav-link active">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About Us</a></li>
+                    <li><a href="courses.html" class="nav-link">Courses</a></li>
+                    <li><a href="campuses.html" class="nav-link">Campuses</a></li>
+                    <li><a href="admissions.html" class="nav-link">Admissions</a></li>
+                    <li><a href="graduations.html" class="nav-link">Graduations</a></li>
+                    <li><a href="student-life.html" class="nav-link">Student Life</a></li>
+                    <li><a href="news.html" class="nav-link">News & Events</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="apply.html" class="btn btn-primary">Apply Now</a>
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Navigation">&#9776;</button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- COURSE HERO -->
+        <section class="page-hero">
+            <div class="container">
+                <nav class="breadcrumb" aria-label="Breadcrumb">
+                    <a href="index.html">Home</a> <span>/</span> 
+                    <a href="courses.html">Courses</a> <span>/</span> 
+                    <span id="courseBreadcrumb">Programme Details</span>
+                </nav>
+                <span class="hero-eyebrow" id="courseCategoryBadge">Career Field</span>
+                <h1 id="courseTitle">Loading Programme...</h1>
+                <p id="courseShortIntro">Practical, hands-on training designed for employment and entrepreneurship.</p>
+            </div>
+        </section>
+
+        <!-- COURSE CONTENT & STICKY SIDEBAR -->
+        <section class="section-padding bg-ivory">
+            <div class="container course-detail-layout" id="courseDetailContainer">
+                <!-- Left Main Content -->
+                <div>
+                    <div class="detail-block" style="padding: 0; overflow: hidden;">
+                        <img id="courseHeroImage" src="" alt="Course practical training" style="width: 100%; height: 340px; object-fit: cover;">
+                    </div>
+
+                    <div class="detail-block">
+                        <h2>Course Overview</h2>
+                        <p id="courseOverview" style="color: var(--text-muted); line-height: 1.75;"></p>
+                    </div>
+
+                    <div class="detail-block">
+                        <h2>What You Will Learn & Practical Skills</h2>
+                        <ul class="detail-list" id="courseOutcomes"></ul>
+                    </div>
+
+                    <div class="detail-block">
+                        <h2>Core Training Modules</h2>
+                        <div class="modules-grid" id="courseModules"></div>
+                    </div>
+
+                    <div class="detail-block">
+                        <h2>Entry Requirements & Progression</h2>
+                        <p id="courseRequirements" style="color: var(--text-muted);"></p>
+                    </div>
+
+                    <div class="detail-block">
+                        <h2>Career & Entrepreneurship Opportunities</h2>
+                        <ul class="detail-list" id="courseCareers"></ul>
+                    </div>
+                </div>
+
+                <!-- Right Sticky Facts & CTA Sidebar -->
+                <aside class="course-sidebar-card">
+                    <h3 style="margin-bottom: 16px;">Programme Key Facts</h3>
+
+                    <div class="fact-row">
+                        <span class="fact-label">Available Levels</span>
+                        <span class="fact-value" id="sideLevels">—</span>
+                    </div>
+
+                    <div class="fact-row">
+                        <span class="fact-label">Duration</span>
+                        <span class="fact-value" id="sideDuration">—</span>
+                    </div>
+
+                    <div class="fact-row">
+                        <span class="fact-label">Campuses Offering</span>
+                        <span class="fact-value" id="sideCampuses">—</span>
+                    </div>
+
+                    <div class="fact-row">
+                        <span class="fact-label">Examination / Awarding Body</span>
+                        <span class="fact-value" id="sideExamBody">—</span>
+                    </div>
+
+                    <div class="fact-row">
+                        <span class="fact-label">Fees & Payment Schedule</span>
+                        <span class="fact-value" id="sideFees">—</span>
+                    </div>
+
+                    <div style="display: flex; flex-direction: column; gap: 12px;">
+                        <a id="sideApplyBtn" href="apply.html" class="btn btn-primary" style="width: 100%;">Apply for This Course</a>
+                        <a id="sideWhatsappBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-navy" style="width: 100%;">Enquire on WhatsApp</a>
+                        <a href="courses.html" style="text-align: center; font-size: 0.88rem; color: var(--text-muted); margin-top: 6px;">&larr; Back to All Courses</a>
+                    </div>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>DYKAAN COLLEGE</h3>
+                    <p style="margin-bottom: 12px;"><em>"Skills for Today. Opportunities for Tomorrow."</em></p>
+                    <p>A practical-skills-focused TVET institution in Kenya preparing learners for employment, creativity, and entrepreneurship.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Dykaan College</a></li>
+                        <li><a href="courses.html">All Programmes</a></li>
+                        <li><a href="campuses.html">Campuses & Branches</a></li>
+                        <li><a href="admissions.html">Admissions Guide</a></li>
+                        <li><a href="fees.html">Fees Structure</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Career Schools</h4>
+                    <ul>
+                        <li><a href="courses.html?category=beauty">Beauty & Cosmetology</a></li>
+                        <li><a href="courses.html?category=hospitality">Hospitality & Management</a></li>
+                        <li><a href="courses.html?category=engineering">Technical & Engineering</a></li>
+                        <li><a href="courses.html?category=fashion">Fashion & Design</a></li>
+                        <li><a href="courses.html?category=ict">ICT & Business Studies</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Admissions & Legal</h4>
+                    <ul>
+                        <li><a href="apply.html">Online Application</a></li>
+                        <li><a href="faq.html">Frequently Asked Questions</a></li>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms & Conditions</a></li>
+                        <li><a href="contact.html">Contact Admissions</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 Dykaan College. All Rights Reserved.</span>
+                <span>TVETA Registered Institution (Githurai: TVETA/PRIVATE/TVC/0091/2017)</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/courses-data.js"></script>
+    <script src="assets/js/app.js"></script>
+</body>
+</html>

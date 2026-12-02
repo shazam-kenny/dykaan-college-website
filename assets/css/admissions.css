@@ -1,0 +1,221 @@
+/* =========================================
+   ADMISSIONS STEPS & REQUIREMENTS
+   ========================================= */
+.steps-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    margin-top: 32px;
+}
+
+.step-card {
+    background: var(--bg-white);
+    padding: 28px 24px;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-light);
+    box-shadow: var(--shadow-sm);
+    position: relative;
+}
+
+.step-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--brand-orange);
+    color: var(--bg-white);
+    font-family: var(--font-heading);
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.step-card h3 {
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+}
+
+.step-card p {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+}
+
+.entry-table-wrap {
+    background: var(--bg-white);
+    border-radius: var(--radius-md);
+    overflow-x: auto;
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--border-light);
+}
+
+.dykaan-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.dykaan-table th {
+    background: var(--brand-navy);
+    color: var(--bg-white);
+    padding: 15px 20px;
+    font-size: 0.88rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.dykaan-table td {
+    padding: 15px 20px;
+    border-bottom: 1px solid var(--border-light);
+    font-size: 0.92rem;
+    color: var(--text-dark);
+}
+
+.dykaan-table tr:last-child td {
+    border-bottom: none;
+}
+
+/* =========================================
+   ONLINE APPLICATION FORM (apply.html)
+   ========================================= */
+.apply-layout {
+    display: grid;
+    grid-template-columns: 1.45fr 0.75fr;
+    gap: 40px;
+    align-items: start;
+}
+
+.form-card {
+    background: var(--bg-white);
+    padding: 36px;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-md);
+    border: 1px solid var(--border-light);
+}
+
+.form-section-title {
+    font-size: 1.15rem;
+    color: var(--brand-navy);
+    margin: 26px 0 16px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--bg-ivory);
+}
+
+.form-section-title:first-child {
+    margin-top: 0;
+}
+
+.form-row-2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    margin-bottom: 16px;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--brand-navy);
+    margin-bottom: 6px;
+}
+
+.form-control {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-sm);
+    font-family: var(--font-body);
+    font-size: 0.94rem;
+    background: var(--bg-ivory);
+    color: var(--text-dark);
+    transition: var(--transition);
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: var(--brand-orange);
+    background: var(--bg-white);
+}
+
+.application-success-box {
+    display: none;
+    background: #F0FDF4;
+    border: 2px solid #22C55E;
+    border-radius: var(--radius-md);
+    padding: 32px;
+    margin-top: 24px;
+}
+
+.ref-badge {
+    display: inline-block;
+    background: var(--brand-navy);
+    color: var(--bg-white);
+    font-family: var(--font-heading);
+    font-weight: 700;
+    padding: 8px 16px;
+    border-radius: var(--radius-sm);
+    letter-spacing: 1px;
+    margin: 12px 0;
+}
+
+/* =========================================
+   DOWNLOAD CENTRE CARDS
+   ========================================= */
+.downloads-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+
+.download-card {
+    background: var(--bg-white);
+    padding: 28px;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-light);
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.doc-badge {
+    display: inline-block;
+    background: var(--bg-ivory);
+    color: var(--brand-orange);
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 4px;
+    margin-bottom: 6px;
+}
+
+/* =========================================
+   RESPONSIVE BREAKPOINTS
+   ========================================= */
+@media (max-width: 960px) {
+    .steps-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .apply-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 640px) {
+    .steps-grid, .form-row-2, .downloads-grid {
+        grid-template-columns: 1fr;
+    }
+    .form-card {
+        padding: 24px;
+    }
+    .download-card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

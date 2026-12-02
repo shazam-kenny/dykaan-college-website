@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses Offered at Dykaan College | Beauty, Hospitality, Engineering, ICT & Business</title>
+    <meta name="description" content="Explore Artisan, Certificate, Diploma, and Short Courses at Dykaan College Kenya. Filter programmes by career field, qualification level, and campus availability.">
+    <link rel="canonical" href="https://dykaancollege.ac.ke/courses.html">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/home.css">
+    <link rel="stylesheet" href="assets/css/pages.css">
+    <link rel="stylesheet" href="assets/css/courses.css">
+</head>
+<body>
+
+    <!-- ANNOUNCEMENT BAR -->
+    <div class="announcement-bar">
+        <div class="announcement-inner">
+            <div>
+                <span class="announcement-badge">Admissions Open</span>
+                <span>Ongoing Intake for Artisan, Certificate, Diploma & Short Courses!</span>
+            </div>
+            <div class="announcement-links">
+                <a href="campuses.html">Campuses</a>
+                <a href="fees.html">Fees Structure</a>
+                <a href="download-centre.html">Download Brochure</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- STICKY HEADER -->
+    <header class="site-header">
+        <div class="nav-container">
+            <a href="index.html" class="brand-logo">
+                <img src="assets/images/dykaan-logo.png" alt="Dykaan College Official Crest Logo">
+                <div class="brand-text">
+                    <span class="brand-name">DYKAAN COLLEGE</span>
+                    <span class="brand-motto">Skills for Today. Opportunities for Tomorrow.</span>
+                </div>
+            </a>
+
+            <nav>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="nav-link active">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About Us</a></li>
+                    <li><a href="courses.html" class="nav-link">Courses</a></li>
+                    <li><a href="campuses.html" class="nav-link">Campuses</a></li>
+                    <li><a href="admissions.html" class="nav-link">Admissions</a></li>
+                    <li><a href="graduations.html" class="nav-link">Graduations</a></li>
+                    <li><a href="student-life.html" class="nav-link">Student Life</a></li>
+                    <li><a href="news.html" class="nav-link">News & Events</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="apply.html" class="btn btn-primary">Apply Now</a>
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Navigation">&#9776;</button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- PAGE HERO -->
+        <section class="page-hero">
+            <div class="container">
+                <nav class="breadcrumb" aria-label="Breadcrumb">
+                    <a href="index.html">Home</a> <span>/</span> <span>Courses</span>
+                </nav>
+                <h1>Explore Our Programmes</h1>
+                <p>Use the Smart Course Finder below to filter practical TVET courses across six career fields, qualification levels, and campus locations.</p>
+            </div>
+        </section>
+
+        <!-- SMART COURSE FINDER -->
+        <section class="section-padding" style="padding-top: 0;">
+            <div class="container">
+                <div class="finder-toolbar">
+                    <div class="toolbar-grid">
+                        <div class="filter-field">
+                            <label for="searchCourse">Search Programme</label>
+                            <input type="text" id="searchCourse" class="filter-input" placeholder="e.g., Hairdressing, Plumbing, Barista, ICT...">
+                        </div>
+
+                        <div class="filter-field">
+                            <label for="filterCategory">Career Field</label>
+                            <select id="filterCategory" class="filter-input">
+                                <option value="">All Career Fields</option>
+                                <option value="beauty">Beauty, Cosmetology & Personal Care</option>
+                                <option value="hospitality">Hospitality & Management</option>
+                                <option value="engineering">Technical & Engineering Trades</option>
+                                <option value="fashion">Fashion & Design</option>
+                                <option value="ict">ICT & Digital Skills</option>
+                                <option value="business">Business & Professional Studies</option>
+                            </select>
+                        </div>
+
+                        <div class="filter-field">
+                            <label for="filterLevel">Qualification Level</label>
+                            <select id="filterLevel" class="filter-input">
+                                <option value="">All Levels</option>
+                                <option value="Diploma">Diploma</option>
+                                <option value="Certificate">Certificate</option>
+                                <option value="Artisan">Artisan</option>
+                                <option value="Short Course">Short Course</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <button type="button" id="resetFilters" class="btn btn-navy" style="padding: 11px 20px;">Reset</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="results-meta">
+                    <span class="results-count" id="resultsCount">Showing all programmes</span>
+                    <span style="font-size: 0.85rem; color: var(--text-muted);">*Course availability varies by campus. Confirm current intake schedule with Admissions.</span>
+                </div>
+
+                <!-- DYNAMIC COURSE GRID -->
+                <div class="courses-directory-grid" id="coursesGrid"></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>DYKAAN COLLEGE</h3>
+                    <p style="margin-bottom: 12px;"><em>"Skills for Today. Opportunities for Tomorrow."</em></p>
+                    <p>A practical-skills-focused TVET institution in Kenya preparing learners for employment, creativity, and entrepreneurship.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Dykaan College</a></li>
+                        <li><a href="courses.html">All Programmes</a></li>
+                        <li><a href="campuses.html">Campuses & Branches</a></li>
+                        <li><a href="admissions.html">Admissions Guide</a></li>
+                        <li><a href="fees.html">Fees Structure</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Career Schools</h4>
+                    <ul>
+                        <li><a href="courses.html?category=beauty">Beauty & Cosmetology</a></li>
+                        <li><a href="courses.html?category=hospitality">Hospitality & Management</a></li>
+                        <li><a href="courses.html?category=engineering">Technical & Engineering</a></li>
+                        <li><a href="courses.html?category=fashion">Fashion & Design</a></li>
+                        <li><a href="courses.html?category=ict">ICT & Business Studies</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Admissions & Legal</h4>
+                    <ul>
+                        <li><a href="apply.html">Online Application</a></li>
+                        <li><a href="faq.html">Frequently Asked Questions</a></li>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms & Conditions</a></li>
+                        <li><a href="contact.html">Contact Admissions</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 Dykaan College. All Rights Reserved.</span>
+                <span>TVETA Registered Institution (Githurai: TVETA/PRIVATE/TVC/0091/2017)</span>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/254700000000?text=Hello%20Dykaan%20College%20Admissions,%20I%20would%20like%20to%20enquire%20about%20your%20courses." 
+       class="whatsapp-float" target="_blank" rel="noopener noreferrer">
+        <span>WhatsApp Admissions</span>
+    </a>
+
+    <script src="assets/js/courses-data.js"></script>
+    <script src="assets/js/app.js"></script>
+</body>
+</html>

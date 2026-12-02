@@ -1,0 +1,547 @@
+/* =========================================
+   SECTION 3: HERO SECTION
+   ========================================= */
+.hero-section {
+    position: relative;
+    background: linear-gradient(125deg, rgba(20, 18, 69, 0.94) 0%, rgba(31, 28, 99, 0.86) 55%, rgba(230, 126, 34, 0.25) 100%),
+                url('https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+    color: var(--bg-white);
+    padding: 105px 0 130px;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 45px;
+    align-items: center;
+}
+
+.hero-eyebrow {
+    display: inline-block;
+    background: rgba(230, 126, 34, 0.2);
+    border: 1px solid var(--brand-orange);
+    color: #FDBA74;
+    font-family: var(--font-heading);
+    font-size: 0.82rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 6px 16px;
+    border-radius: var(--radius-pill);
+    margin-bottom: 20px;
+}
+
+.hero-title {
+    color: var(--bg-white);
+    font-size: clamp(2.2rem, 4vw, 3.4rem);
+    font-weight: 800;
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.hero-title span {
+    color: var(--brand-orange);
+}
+
+.hero-subtitle {
+    font-size: 1.08rem;
+    color: #E2E8F0;
+    max-width: 600px;
+    margin-bottom: 32px;
+    line-height: 1.7;
+}
+
+.hero-cta-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+/* Quick Course Finder Card on Hero */
+.hero-finder-card {
+    background: var(--bg-white);
+    color: var(--text-dark);
+    padding: 32px;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-lg);
+    border-top: 5px solid var(--brand-orange);
+}
+
+.hero-finder-card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 6px;
+}
+
+.hero-finder-card p {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    margin-bottom: 20px;
+}
+
+.finder-group {
+    margin-bottom: 15px;
+}
+
+.finder-group label {
+    display: block;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--brand-navy);
+    margin-bottom: 6px;
+}
+
+.finder-control {
+    width: 100%;
+    padding: 11px 14px;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-sm);
+    font-family: var(--font-body);
+    font-size: 0.92rem;
+    color: var(--text-dark);
+    background: var(--bg-ivory);
+}
+
+.finder-control:focus {
+    outline: none;
+    border-color: var(--brand-orange);
+    background: var(--bg-white);
+}
+
+/* =========================================
+   SECTION 4: VERIFIED TRUST INDICATORS
+   ========================================= */
+.trust-strip {
+    margin-top: -55px;
+    position: relative;
+    z-index: 10;
+}
+
+.trust-grid {
+    background: var(--bg-white);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-md);
+    padding: 28px 35px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    border-bottom: 4px solid var(--brand-navy);
+}
+
+.trust-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+}
+
+.trust-icon {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    background: rgba(230, 126, 34, 0.12);
+    color: var(--brand-orange);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 1.2rem;
+}
+
+.trust-item h4 {
+    font-size: 0.95rem;
+    margin-bottom: 3px;
+}
+
+.trust-item p {
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    line-height: 1.4;
+}
+
+/* =========================================
+   SECTION HEADERS
+   ========================================= */
+.section-header {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 55px;
+}
+
+.section-tag {
+    display: inline-block;
+    color: var(--brand-orange);
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    margin-bottom: 8px;
+}
+
+.section-header h2 {
+    font-size: clamp(1.8rem, 3vw, 2.4rem);
+    margin-bottom: 14px;
+}
+
+.section-header p {
+    color: var(--text-muted);
+    font-size: 1rem;
+}
+
+/* =========================================
+   SECTION 5: WELCOME TO DYKAAN
+   ========================================= */
+.welcome-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    align-items: center;
+}
+
+.welcome-image-wrap {
+    position: relative;
+}
+
+.welcome-image-wrap img {
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-md);
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+}
+
+.welcome-badge-box {
+    position: absolute;
+    bottom: -20px;
+    right: -20px;
+    background: var(--brand-navy);
+    color: var(--bg-white);
+    padding: 20px 26px;
+    border-radius: var(--radius-md);
+    border-left: 5px solid var(--brand-orange);
+    box-shadow: var(--shadow-md);
+}
+
+.welcome-badge-box strong {
+    display: block;
+    font-family: var(--font-heading);
+    font-size: 1.15rem;
+    color: var(--brand-orange);
+}
+
+.welcome-badge-box span {
+    font-size: 0.85rem;
+}
+
+.welcome-content h2 {
+    font-size: 2.1rem;
+    margin-bottom: 18px;
+}
+
+.welcome-content p {
+    color: var(--text-muted);
+    margin-bottom: 18px;
+}
+
+.welcome-checklist {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin: 24px 0 30px;
+}
+
+.welcome-checklist li {
+    font-weight: 600;
+    font-size: 0.92rem;
+    color: var(--brand-navy);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.welcome-checklist li::before {
+    content: '✓';
+    color: var(--brand-orange);
+    font-weight: 800;
+}
+
+/* =========================================
+   SECTION 6: COURSE CATEGORIES (6 FIELDS)
+   ========================================= */
+.categories-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.category-card {
+    background: var(--bg-white);
+    border-radius: var(--radius-md);
+    padding: 30px;
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--border-light);
+    transition: var(--transition);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.category-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--brand-orange);
+}
+
+.category-number {
+    font-family: var(--font-heading);
+    font-size: 0.85rem;
+    font-weight: 800;
+    color: var(--brand-orange);
+    margin-bottom: 10px;
+    display: block;
+}
+
+.category-card h3 {
+    font-size: 1.25rem;
+    margin-bottom: 14px;
+}
+
+.category-courses-list {
+    margin-bottom: 22px;
+}
+
+.category-courses-list li {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    padding: 5px 0;
+    border-bottom: 1px dashed var(--border-light);
+}
+
+.category-courses-list li:last-child {
+    border-bottom: none;
+}
+
+.category-link {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 0.9rem;
+    color: var(--brand-navy);
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.category-card:hover .category-link {
+    color: var(--brand-orange);
+}
+
+/* =========================================
+   SECTION 7 & 11: WHY CHOOSE & ADMISSIONS STEPS
+   ========================================= */
+.steps-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.step-card {
+    background: var(--bg-white);
+    padding: 28px;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    position: relative;
+    border-top: 4px solid var(--brand-navy);
+}
+
+.step-num {
+    width: 38px;
+    height: 38px;
+    background: var(--brand-orange);
+    color: var(--bg-white);
+    font-family: var(--font-heading);
+    font-weight: 700;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 16px;
+}
+
+.step-card h3 {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+
+.step-card p {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+}
+
+/* =========================================
+   SECTION 10: CAMPUS DIRECTORY PREVIEW
+   ========================================= */
+.campus-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.campus-card {
+    background: var(--bg-white);
+    border-radius: var(--radius-md);
+    padding: 32px;
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--border-light);
+}
+
+.status-badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: var(--radius-pill);
+    font-size: 0.78rem;
+    font-weight: 700;
+    margin-bottom: 14px;
+}
+
+.status-verified {
+    background: #DCFCE7;
+    color: #166534;
+}
+
+.status-verify-pending {
+    background: #FEF3C7;
+    color: #92400E;
+}
+
+.campus-card h3 {
+    font-size: 1.35rem;
+    margin-bottom: 10px;
+}
+
+.campus-card p {
+    color: var(--text-muted);
+    font-size: 0.94rem;
+    margin-bottom: 16px;
+}
+
+/* =========================================
+   SECTION 16: FINAL CTA BANNER
+   ========================================= */
+.final-cta-section {
+    background: linear-gradient(135deg, var(--brand-navy) 0%, var(--brand-navy-dark) 100%);
+    color: var(--bg-white);
+    text-align: center;
+    padding: 75px 5%;
+}
+
+.final-cta-section h2 {
+    color: var(--bg-white);
+    font-size: clamp(1.8rem, 3vw, 2.5rem);
+    margin-bottom: 14px;
+}
+
+.final-cta-section p {
+    color: #CBD5E1;
+    max-width: 650px;
+    margin: 0 auto 30px;
+    font-size: 1.05rem;
+}
+
+/* =========================================
+   SECTION 17: COMPREHENSIVE FOOTER & WHATSAPP
+   ========================================= */
+.site-footer {
+    background: #0F0D33;
+    color: #CBD5E1;
+    padding: 70px 0 25px;
+    font-size: 0.9rem;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
+    gap: 40px;
+    padding-bottom: 45px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-brand h3 {
+    color: var(--bg-white);
+    margin-bottom: 12px;
+}
+
+.footer-col h4 {
+    color: var(--brand-orange);
+    font-size: 1rem;
+    margin-bottom: 16px;
+}
+
+.footer-col ul li {
+    margin-bottom: 10px;
+}
+
+.footer-col ul li a:hover {
+    color: var(--brand-orange);
+    padding-left: 4px;
+}
+
+.footer-bottom {
+    padding-top: 25px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    font-size: 0.82rem;
+    color: #94A3B8;
+}
+
+.whatsapp-float {
+    position: fixed;
+    bottom: 26px;
+    right: 26px;
+    background: var(--whatsapp-green);
+    color: var(--bg-white);
+    padding: 13px 20px;
+    border-radius: var(--radius-pill);
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 0.9rem;
+    box-shadow: 0 10px 25px rgba(37, 211, 102, 0.35);
+    z-index: 999;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.whatsapp-float:hover {
+    transform: translateY(-3px);
+    background: #20BD5A;
+}
+
+/* =========================================
+   RESPONSIVE BREAKPOINTS
+   ========================================= */
+@media (max-width: 1024px) {
+    .hero-grid, .welcome-grid {
+        grid-template-columns: 1fr;
+    }
+    .trust-grid, .steps-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .categories-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 640px) {
+    .trust-grid, .categories-grid, .steps-grid, .campus-grid, .footer-grid, .welcome-checklist {
+        grid-template-columns: 1fr;
+    }
+    .welcome-badge-box {
+        right: 12px;
+        bottom: 12px;
+    }
+}

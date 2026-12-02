@@ -1,0 +1,154 @@
+/* =========================================
+   CAMPUS DIRECTORY LAYOUT
+   ========================================= */
+.campus-profile-card {
+    background: var(--bg-white);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-md);
+    border: 1px solid var(--border-light);
+    overflow: hidden;
+    margin-bottom: 45px;
+}
+
+.campus-profile-card.featured-campus {
+    border-top: 5px solid var(--brand-orange);
+}
+
+.campus-profile-card.pending-campus {
+    border-top: 5px solid var(--brand-navy);
+}
+
+.campus-top-grid {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+}
+
+.campus-info-pane {
+    padding: 36px;
+}
+
+.campus-header-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.campus-info-pane h2 {
+    font-size: 1.65rem;
+    margin-bottom: 6px;
+}
+
+.tveta-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: #DCFCE7;
+    color: #166534;
+    font-size: 0.8rem;
+    font-weight: 700;
+    padding: 6px 14px;
+    border-radius: var(--radius-pill);
+}
+
+.tveta-tag.pending {
+    background: #FEF3C7;
+    color: #92400E;
+}
+
+.campus-meta-list {
+    margin: 22px 0;
+    display: grid;
+    gap: 14px;
+    background: var(--bg-ivory);
+    padding: 20px;
+    border-radius: var(--radius-sm);
+    border-left: 4px solid var(--brand-navy);
+}
+
+.campus-meta-item {
+    font-size: 0.94rem;
+    color: var(--text-dark);
+}
+
+.campus-meta-item strong {
+    color: var(--brand-navy);
+    display: inline-block;
+    min-width: 155px;
+}
+
+.campus-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+/* Map & Visual Pane */
+.campus-map-pane {
+    background: var(--bg-ivory);
+    display: flex;
+    flex-direction: column;
+    border-left: 1px solid var(--border-light);
+}
+
+.campus-map-frame {
+    width: 100%;
+    height: 100%;
+    min-height: 340px;
+    border: none;
+}
+
+/* Campus Programmes Drawer */
+.campus-courses-bar {
+    background: var(--bg-ivory);
+    padding: 26px 36px;
+    border-top: 1px solid var(--border-light);
+}
+
+.campus-courses-bar h3 {
+    font-size: 1.05rem;
+    margin-bottom: 14px;
+    color: var(--brand-navy);
+}
+
+.campus-course-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.campus-course-pill {
+    background: var(--bg-white);
+    border: 1px solid var(--border-light);
+    color: var(--text-dark);
+    font-size: 0.82rem;
+    font-weight: 600;
+    padding: 6px 13px;
+    border-radius: var(--radius-pill);
+    transition: var(--transition);
+}
+
+.campus-course-pill:hover {
+    background: var(--brand-navy);
+    color: var(--bg-white);
+    border-color: var(--brand-navy);
+}
+
+/* =========================================
+   RESPONSIVE BREAKPOINTS
+   ========================================= */
+@media (max-width: 960px) {
+    .campus-top-grid {
+        grid-template-columns: 1fr;
+    }
+    .campus-map-pane {
+        border-left: none;
+        border-top: 1px solid var(--border-light);
+    }
+    .campus-info-pane, .campus-courses-bar {
+        padding: 24px;
+    }
+}

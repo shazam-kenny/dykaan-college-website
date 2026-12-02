@@ -1,0 +1,242 @@
+/* =========================================
+   GALLERY FILTER & GRID
+   ========================================= */
+.filter-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 34px;
+}
+
+.filter-tab-btn {
+    background: var(--bg-white);
+    border: 1px solid var(--border-light);
+    color: var(--brand-navy);
+    font-family: var(--font-heading);
+    font-weight: 600;
+    font-size: 0.85rem;
+    padding: 9px 18px;
+    border-radius: var(--radius-pill);
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.filter-tab-btn:hover,
+.filter-tab-btn.active {
+    background: var(--brand-navy);
+    color: var(--bg-white);
+    border-color: var(--brand-navy);
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.gallery-card {
+    background: var(--bg-white);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--border-light);
+    transition: var(--transition);
+}
+
+.gallery-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+}
+
+.gallery-card img {
+    width: 100%;
+    height: 235px;
+    object-fit: cover;
+}
+
+.gallery-caption {
+    padding: 16px 20px;
+}
+
+.gallery-caption span {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--brand-orange);
+    margin-bottom: 4px;
+}
+
+.gallery-caption h3 {
+    font-size: 1rem;
+    color: var(--brand-navy);
+}
+
+/* =========================================
+   NEWS & EVENTS CARDS
+   ========================================= */
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.news-card {
+    background: var(--bg-white);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    border: 1px solid var(--border-light);
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+}
+
+.news-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.news-content {
+    padding: 24px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.news-date {
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--brand-orange);
+    text-transform: uppercase;
+    margin-bottom: 8px;
+    display: block;
+}
+
+.news-content h3 {
+    font-size: 1.15rem;
+    margin-bottom: 10px;
+}
+
+.news-content p {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    margin-bottom: 18px;
+}
+
+/* =========================================
+   FAQ ACCORDION
+   ========================================= */
+.faq-list {
+    max-width: 860px;
+    margin: 0 auto;
+    display: grid;
+    gap: 14px;
+}
+
+.faq-item {
+    background: var(--bg-white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+}
+
+.faq-question {
+    width: 100%;
+    text-align: left;
+    background: none;
+    border: none;
+    padding: 20px 24px;
+    font-family: var(--font-heading);
+    font-size: 1.02rem;
+    font-weight: 600;
+    color: var(--brand-navy);
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+.faq-question:hover {
+    background: var(--bg-ivory);
+}
+
+.faq-icon {
+    color: var(--brand-orange);
+    font-size: 1.3rem;
+    font-weight: 700;
+    transition: transform 0.25s ease;
+}
+
+.faq-item.open .faq-icon {
+    transform: rotate(45deg);
+}
+
+.faq-answer {
+    display: none;
+    padding: 0 24px 20px;
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    line-height: 1.7;
+    border-top: 1px solid var(--bg-ivory);
+}
+
+.faq-item.open .faq-answer {
+    display: block;
+}
+
+/* =========================================
+   CONTACT & LEGAL PAGES
+   ========================================= */
+.contact-grid {
+    display: grid;
+    grid-template-columns: 0.95fr 1.25fr;
+    gap: 40px;
+    align-items: start;
+}
+
+.legal-container {
+    max-width: 880px;
+    margin: 0 auto;
+    background: var(--bg-white);
+    padding: 42px;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-light);
+}
+
+.legal-container h2 {
+    font-size: 1.35rem;
+    margin: 28px 0 12px;
+}
+
+.legal-container h2:first-child {
+    margin-top: 0;
+}
+
+.legal-container p,
+.legal-container li {
+    color: var(--text-muted);
+    margin-bottom: 12px;
+    line-height: 1.75;
+}
+
+@media (max-width: 960px) {
+    .gallery-grid, .news-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 640px) {
+    .gallery-grid, .news-grid {
+        grid-template-columns: 1fr;
+    }
+    .legal-container {
+        padding: 24px;
+    }
+}

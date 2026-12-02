@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apply Online | Dykaan College Admissions Portal</title>
+    <meta name="description" content="Submit your online application to Dykaan College Kenya for Artisan, Certificate, Diploma, and Short Courses.">
+    <link rel="canonical" href="https://dykaancollege.ac.ke/apply.html">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/home.css">
+    <link rel="stylesheet" href="assets/css/pages.css">
+    <link rel="stylesheet" href="assets/css/courses.css">
+    <link rel="stylesheet" href="assets/css/admissions.css">
+
+    <style>
+        /* Ensure confirmation box is hidden until triggered by app.js */
+        .application-success-box[hidden] {
+            display: none;
+        }
+        .consent-label {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            font-weight: 400;
+            cursor: pointer;
+            line-height: 1.5;
+        }
+        .consent-label input[type="checkbox"] {
+            margin-top: 4px;
+            flex-shrink: 0;
+        }
+        .consent-label a {
+            color: var(--brand-orange);
+            text-decoration: underline;
+        }
+        .btn-full {
+            width: 100%;
+        }
+        .btn-submit-app {
+            width: 100%;
+            padding: 15px;
+            font-size: 1rem;
+        }
+        .success-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        /* Clean receipt printing */
+        @media print {
+            .announcement-bar,
+            .site-header,
+            .page-hero,
+            .course-sidebar-card,
+            .site-footer,
+            #dykaanApplicationForm,
+            .success-actions {
+                display: none !important;
+            }
+            body, .section-padding, .form-card {
+                background: #ffffff !important;
+                box-shadow: none !important;
+                border: none !important;
+                padding: 0 !important;
+                margin: 0 !important;
+                width: 100% !important;
+            }
+            #applicationSuccessBox {
+                display: block !important;
+                border: 2px solid #166534 !important;
+                padding: 24px !important;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ANNOUNCEMENT BAR -->
+    <div class="announcement-bar">
+        <div class="announcement-inner">
+            <div>
+                <span class="announcement-badge">Admissions Open</span>
+                <span>Ongoing Intake for Artisan, Certificate, Diploma &amp; Short Courses!</span>
+            </div>
+            <div class="announcement-links">
+                <a href="campuses.html">Campuses</a>
+                <a href="fees.html">Fees Structure</a>
+                <a href="download-centre.html">Download Brochure</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- STICKY HEADER -->
+    <header class="site-header">
+        <div class="nav-container">
+            <a href="index.html" class="brand-logo">
+                <img src="assets/images/dykaan-logo.png" alt="Dykaan College Official Crest Logo">
+                <div class="brand-text">
+                    <span class="brand-name">DYKAAN COLLEGE</span>
+                    <span class="brand-motto">Skills for Today. Opportunities for Tomorrow.</span>
+                </div>
+            </a>
+
+            <nav aria-label="Primary Navigation">
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About Us</a></li>
+                    <li><a href="courses.html" class="nav-link">Courses</a></li>
+                    <li><a href="campuses.html" class="nav-link">Campuses</a></li>
+                    <li><a href="admissions.html" class="nav-link active" aria-current="page">Admissions</a></li>
+                    <li><a href="graduations.html" class="nav-link">Graduations</a></li>
+                    <li><a href="student-life.html" class="nav-link">Student Life</a></li>
+                    <li><a href="news.html" class="nav-link">News &amp; Events</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="apply.html" class="btn btn-primary">Apply Now</a>
+                <button type="button" class="mobile-toggle" id="mobileToggle" aria-label="Toggle Navigation" aria-expanded="false" aria-controls="navMenu">&#9776;</button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- PAGE HERO -->
+        <section class="page-hero">
+            <div class="container">
+                <nav class="breadcrumb" aria-label="Breadcrumb">
+                    <a href="index.html">Home</a> <span>/</span> 
+                    <a href="admissions.html">Admissions</a> <span>/</span> <span aria-current="page">Online Application</span>
+                </nav>
+                <h1>Online Student Application</h1>
+                <p>Complete the form below to reserve your place for the upcoming intake. Our admissions office will review your details and issue your official admission package.</p>
+            </div>
+        </section>
+
+        <!-- APPLICATION FORM SECTION -->
+        <section class="section-padding bg-ivory">
+            <div class="container apply-layout">
+                <!-- Left Form -->
+                <div class="form-card">
+                    <form id="dykaanApplicationForm" novalidate>
+                        <h2 class="form-section-title">1. Personal Information</h2>
+                        <div class="form-row-2">
+                            <div class="form-group">
+                                <label for="applicantName">Full Name (As on ID / Certificate) *</label>
+                                <input type="text" id="applicantName" name="applicantName" class="form-control" autocomplete="name" required aria-required="true" placeholder="e.g., Jane Wanjiku Kamau">
+                            </div>
+                            <div class="form-group">
+                                <label for="applicantPhone">Phone Number (WhatsApp Active) *</label>
+                                <input type="tel" id="applicantPhone" name="applicantPhone" class="form-control" autocomplete="tel" inputmode="tel" pattern="^(\+?254|0)[17]\d{8}$" title="Enter a valid Kenyan phone number (e.g., 0712345678 or +254712345678)" required aria-required="true" placeholder="e.g., 0712345678">
+                            </div>
+                        </div>
+
+                        <div class="form-row-2">
+                            <div class="form-group">
+                                <label for="applicantEmail">Email Address</label>
+                                <input type="email" id="applicantEmail" name="applicantEmail" class="form-control" autocomplete="email" placeholder="e.g., student@email.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="applicantId">National ID / Birth Certificate No. *</label>
+                                <input type="text" id="applicantId" name="applicantId" class="form-control" required aria-required="true" placeholder="Enter ID or Birth Cert Number">
+                            </div>
+                        </div>
+
+                        <h2 class="form-section-title">2. Academic Background</h2>
+                        <div class="form-row-2">
+                            <div class="form-group">
+                                <label for="highestQual">Highest Qualification Attained *</label>
+                                <select id="highestQual" name="highestQual" class="form-control" required aria-required="true">
+                                    <option value="">-- Select Qualification --</option>
+                                    <option value="KCSE">KCSE Certificate / Result Slip</option>
+                                    <option value="KCPE">KCPE Certificate</option>
+                                    <option value="Artisan/Craft">Artisan / Craft Certificate</option>
+                                    <option value="Other">Other / Adult Learner</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="meanGrade">Mean Grade / Score (If Applicable)</label>
+                                <input type="text" id="meanGrade" name="meanGrade" class="form-control" placeholder="e.g., C-, D+, D, or N/A">
+                            </div>
+                        </div>
+
+                        <h2 class="form-section-title">3. Programme &amp; Campus Selection</h2>
+                        <div class="form-group">
+                            <label for="selectedCourse">Preferred Course / Programme *</label>
+                            <select id="selectedCourse" name="selectedCourse" class="form-control" required aria-required="true">
+                                <option value="">-- Choose a Programme --</option>
+                            </select>
+                        </div>
+
+                        <div class="form-row-2">
+                            <div class="form-group">
+                                <label for="selectedLevel">Qualification Level *</label>
+                                <select id="selectedLevel" name="selectedLevel" class="form-control" required aria-required="true">
+                                    <option value="Certificate">Certificate</option>
+                                    <option value="Diploma">Diploma</option>
+                                    <option value="Artisan">Artisan</option>
+                                    <option value="Short Course">Short Course</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="selectedCampus">Preferred Campus *</label>
+                                <select id="selectedCampus" name="selectedCampus" class="form-control" required aria-required="true">
+                                    <option value="Githurai Campus">Githurai Campus (TVETA Accredited)</option>
+                                    <option value="Enquire Other Branch">Enquire Other Study Centre</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-row-2">
+                            <div class="form-group">
+                                <label for="preferredIntake">Preferred Intake *</label>
+                                <select id="preferredIntake" name="preferredIntake" class="form-control" required aria-required="true">
+                                    <option value="Immediate / Rolling Short Course Intake">Immediate / Rolling Intake</option>
+                                    <option value="January Intake">January Intake</option>
+                                    <option value="May Intake">May Intake</option>
+                                    <option value="September Intake">September Intake</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="studyMode">Preferred Study Mode *</label>
+                                <select id="studyMode" name="studyMode" class="form-control" required aria-required="true">
+                                    <option value="Full-Time (Day)">Full-Time (Day Classes)</option>
+                                    <option value="Part-Time / Evening">Part-Time / Evening</option>
+                                    <option value="Weekend Practical">Weekend Practical Classes</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="privacyConsent" class="consent-label">
+                                <input type="checkbox" id="privacyConsent" name="privacyConsent" required aria-required="true">
+                                <span>I confirm that the information submitted is accurate and consent to Dykaan College contacting me regarding my admission in accordance with the <a href="privacy-policy.html">Privacy Policy</a>.</span>
+                            </label>
+                        </div>
+
+                        <button type="submit" id="submitApplicationBtn" class="btn btn-primary btn-submit-app">Submit Online Application</button>
+                    </form>
+
+                    <!-- CONFIRMATION RECEIPT BOX -->
+                    <div id="applicationSuccessBox" class="application-success-box" role="status" aria-live="polite" hidden>
+                        <h3 style="color: #166534; font-size: 1.35rem;">&#10003; Application Registered Successfully!</h3>
+                        <p style="margin-top: 8px; color: var(--text-dark);">Thank you, <strong id="confirmStudentName"></strong>. Your application details have been prepared with the reference number below:</p>
+                        <div class="ref-badge" id="confirmRefNumber">DC-2026-0000</div>
+                        <p style="font-size: 0.92rem; color: var(--text-muted); margin-bottom: 18px;">To fast-track your official admission letter and fee structure, forward this reference directly to our Admissions WhatsApp Desk or print a copy for campus reporting.</p>
+                        <div class="success-actions">
+                            <a id="sendAppWhatsappBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Send Summary via WhatsApp &rarr;</a>
+                            <button type="button" onclick="window.print()" class="btn btn-navy">Print / Save Confirmation</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Help Sidebar -->
+                <aside class="course-sidebar-card">
+                    <h3 style="margin-bottom: 14px;">Admissions Support</h3>
+                    <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 18px;">Not sure which qualification level fits your KCSE grade or career goals? Speak directly with an admissions advisor before submitting.</p>
+
+                    <div class="fact-row">
+                        <span class="fact-label">Accredited Campus</span>
+                        <span class="fact-value">Githurai Campus (TVETA/PRIVATE/TVC/0091/2017)</span>
+                    </div>
+
+                    <div class="fact-row">
+                        <span class="fact-label">Application Processing</span>
+                        <span class="fact-value">Same-Day / Within 24 Hours</span>
+                    </div>
+
+                    <div class="fact-row">
+                        <span class="fact-label">Need Assistance?</span>
+                        <span class="fact-value">Admissions Desk (Mon – Sat, 8:00 AM – 5:00 PM)</span>
+                    </div>
+
+                    <a href="https://wa.me/254700000000?text=Hello%20Dykaan%20College%20Admissions,%20I%20need%20help%20choosing%20a%20course%20to%20apply%20for." target="_blank" rel="noopener noreferrer" class="btn btn-navy btn-full">Chat With Admissions</a>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>DYKAAN COLLEGE</h3>
+                    <p style="margin-bottom: 12px;"><em>"Skills for Today. Opportunities for Tomorrow."</em></p>
+                    <p>A practical-skills-focused TVET institution in Kenya preparing learners for employment, creativity, and entrepreneurship.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Dykaan College</a></li>
+                        <li><a href="courses.html">All Programmes</a></li>
+                        <li><a href="campuses.html">Campuses &amp; Branches</a></li>
+                        <li><a href="admissions.html">Admissions Guide</a></li>
+                        <li><a href="fees.html">Fees Structure</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Career Schools</h4>
+                    <ul>
+                        <li><a href="courses.html?category=beauty">Beauty &amp; Cosmetology</a></li>
+                        <li><a href="courses.html?category=hospitality">Hospitality &amp; Management</a></li>
+                        <li><a href="courses.html?category=engineering">Technical &amp; Engineering</a></li>
+                        <li><a href="courses.html?category=fashion">Fashion &amp; Design</a></li>
+                        <li><a href="courses.html?category=ict">ICT &amp; Business Studies</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Admissions &amp; Legal</h4>
+                    <ul>
+                        <li><a href="apply.html">Online Application</a></li>
+                        <li><a href="faq.html">Frequently Asked Questions</a></li>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms &amp; Conditions</a></li>
+                        <li><a href="contact.html">Contact Admissions</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 Dykaan College. All Rights Reserved.</span>
+                <span>TVETA Registered Institution (Githurai: TVETA/PRIVATE/TVC/0091/2017)</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/courses-data.js"></script>
+    <script src="assets/js/app.js"></script>
+</body>
+</html>

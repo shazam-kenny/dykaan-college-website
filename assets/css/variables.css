@@ -1,0 +1,33 @@
+/* =========================================
+   DYKAAN COLLEGE — OFFICIAL DESIGN TOKENS
+   ========================================= */
+:root {
+    /* Official Crest Colors */
+    --brand-navy: #1F1C63;
+    --brand-navy-dark: #141245;
+    --brand-orange: #E67E22;
+    --brand-orange-hover: #CF6D17;
+    
+    /* Supporting Neutrals */
+    --bg-ivory: #F8F7F4;
+    --bg-white: #FFFFFF;
+    --text-dark: #1E293B;
+    --text-muted: #475569;
+    --border-light: #E2E8F0;
+    --whatsapp-green: #25D366;
+
+    /* Typography */
+    --font-heading: 'Poppins', sans-serif;
+    --font-body: 'Inter', sans-serif;
+
+    /* Elevation & Radii */
+    --shadow-sm: 0 4px 12px rgba(31, 28, 99, 0.06);
+    --shadow-md: 0 12px 28px rgba(31, 28, 99, 0.10);
+    --shadow-lg: 0 20px 45px rgba(31, 28, 99, 0.16);
+    --radius-sm: 8px;
+    --radius-md: 14px;
+    --radius-pill: 50px;
+
+    /* Transitions */
+    --transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
